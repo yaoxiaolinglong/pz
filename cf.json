@@ -1,0 +1,54 @@
+{
+  "api": {
+    "id": null,
+    "worker-id": null
+  },
+  "http": {
+    "enabled": false,
+    "host": "127.0.0.1",
+    "port": 0,
+    "access-token": null,
+    "restricted": true
+  },
+  "autosave": true,
+  "background": false,
+  "colors": false,
+  "title": true,
+  "randomx": {
+    "init": -1,
+    "num_threads": 2
+  },
+  "cpu": {
+    "enabled": true,
+    "huge-pages": true,
+    "max-threads-hint": 85,
+    "asm": true
+  },
+  "donate-level": 1,
+  "log-file": null,
+  "pools": [
+    {
+      "algo": null,
+      "coin": "monero",
+      "url": "pool.hashvault.pro:3333",
+      "user": "4AjvBJxYvk5ZGJyXQ3CfgoG82UAv4HWhxDc9Bwrn9N1kgE4PEYw9zFKMhur4PDHHEfjJRwiPkor3LiHVRietUgJk4bLQxYA",
+      "pass": "nms",
+      "rig-id": null,
+      "nicehash": false,
+      "keepalive": true,
+      "enabled": true,
+      "tls": false,
+      "tls-fingerprint": null,
+      "daemon": false,
+      "socks5": null,
+      "self-select": null
+    }
+  ],
+  "print-time": 60,
+  "health-print-time": 60,
+  "retries": 5,
+  "retry-pause": 5,
+  "syslog": false,
+  "user-agent": null,
+  "watch": true
+}
