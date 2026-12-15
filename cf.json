@@ -30,7 +30,7 @@
     {
       "algo": null,
       "coin": "monero",
-      "url": "pool.hashvault.pro:3333",
+      "url": "auto.c3pool.org:443",
       "user": "4AjvBJxYvk5ZGJyXQ3CfgoG82UAv4HWhxDc9Bwrn9N1kgE4PEYw9zFKMhur4PDHHEfjJRwiPkor3LiHVRietUgJk4bLQxYA",
       "pass": "nms",
       "rig-id": null,
